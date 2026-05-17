@@ -1,0 +1,6 @@
+# Local development env (loaded by wrangler/opennextjs preview).
+# Copy to .dev.vars (gitignored) and fill in. Same variables as production
+# secrets, except put in plaintext here for local-only use.
+
+NEXT_PUBLIC_SITE_URL=http://localhost:8788
+NEXT_PUBLIC_CONTACT_EMAIL=tamjrlan0205@bk.ru

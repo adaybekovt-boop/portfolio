@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "siteTitle": "Тамерлан Адайбеков — инженер-программист",
+    "siteDescription": "Full-stack, web и mobile разработка. Актобе, Казахстан.",
+    "ogAlt": "Тамерлан Адайбеков — инженер-программист"
+  },
+  "nav": {
+    "work": "Проекты",
+    "about": "О себе",
+    "stack": "Стек",
+    "contact": "Контакты",
+    "skipToContent": "К основному содержанию"
+  },
+  "hero": {
+    "available": "Открыт к full-time и стажировкам",
+    "name": "Тамерлан Адайбеков",
+    "displayName": "Тамер",
+    "role": "Инженер-программист",
+    "positioning": "Full-stack, mobile, web. Фокус — AI engineering и prompt engineering. Совмещаю учёбу с продакшен-работой.",
+    "ctaWork": "Смотреть Orbits",
+    "ctaContact": "Связаться",
+    "location": "Актобе, Казахстан"
+  },
+  "work": {
+    "sectionTitle": "Проекты",
+    "sectionLabel": "Проекты",
+    "viewCaseStudy": "Кейс-стади",
+    "viewRepo": "Исходники",
+    "viewLive": "Демо"
+  },
+  "about": {
+    "sectionTitle": "О себе",
+    "sectionLabel": "О себе",
+    "body": "Full-stack инженер, фокус — AI engineering и prompt engineering. Строю кроссплатформенные приложения, информационно-имиджевые сайты, инструменты на базе AI. Совмещаю обучение с продакшен-работой — полный цикл от дизайна до деплоя. Открыт к full-time и стажировкам."
+  },
+  "stack": {
+    "sectionTitle": "Стек",
+    "sectionLabel": "Стек",
+    "categories": {
+      "languages": "Языки",
+      "frameworks": "Фреймворки",
+      "mobile": "Mobile",
+      "tools": "Инструменты",
+      "other": "Прочее"
+    }
+  },
+  "contact": {
+    "sectionTitle": "Контакты",
+    "sectionLabel": "Контакты",
+    "intro": "TODO: текст — одно предложение. Какие разговоры открыты.",
+    "email": "Почта",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "Все права защищены.",
+    "built": "Собрано на Next.js."
+  },
+  "caseStudy": {
+    "backToWork": "К проектам",
+    "role": "Роль",
+    "period": "Период",
+    "stack": "Стек",
+    "links": "Ссылки",
+    "demo": "Демо",
+    "repo": "Репозиторий",
+    "sections": {
+      "problem": "Задача",
+      "architecture": "Архитектура",
+      "stack": "Стек",
+      "keyDecisions": "Решения",
+      "challenges": "Сложности",
+      "result": "Результат",
+      "links": "Ссылки",
+      "context": "Контекст",
+      "scope": "Объём"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "body": "Такой страницы нет.",
+    "back": "На главную"
+  },
+  "langSwitcher": {
+    "label": "Язык",
+    "en": "EN",
+    "ru": "RU"
+  }
+}

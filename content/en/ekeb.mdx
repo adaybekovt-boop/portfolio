@@ -1,0 +1,48 @@
+## Problem
+
+TODO: copy — one paragraph. Who EKEB is, what audiences the site serves (prospective students, parents, current students), and what the old site couldn’t do.
+
+## Architecture
+
+TODO: copy — outline the moving parts. App Router routes, MDX-driven content for programs / news, R3F scene mounted in hero, Lenis bound to GSAP ticker.
+
+```
+Next.js App Router
+   ├── routes (programs, admissions, news, contacts)
+   ├── MDX content for static pages
+   ├── Lenis ◄─ GSAP ticker ─► ScrollTrigger
+   └── R3F Canvas (hero) + Motion (section reveals)
+```
+
+## Stack
+
+- **Framework:** Next.js 15 (App Router) + TypeScript
+- **Styling:** Tailwind CSS v4
+- **3D:** Three.js via React Three Fiber + drei (PerformanceMonitor, Float, OrbitControls dev only)
+- **Motion:** Motion (Framer Motion v12) for component-level reveals
+- **Scroll:** GSAP + ScrollTrigger, Lenis bound to the GSAP ticker for one source of truth
+- **Content:** MDX via `@next/mdx`
+- **Deploy:** Vercel
+
+## Key decisions
+
+TODO: copy. Suggested points:
+
+1. **Why R3F, not a pre-rendered video.** TODO.
+2. **Why Lenis bound to GSAP ticker, not two independent loops.** TODO.
+3. **Why MDX, not a CMS.** TODO.
+4. **Why Motion, not bare CSS keyframes.** TODO.
+5. **Why one cinematic moment in hero, then restraint downstream.** TODO.
+
+## Challenges
+
+TODO: copy. Suggested points: keeping FPS budget on low-end devices (PerformanceMonitor + tier fallback), reduced-motion path, scroll-driven choreography that survives RU↔EN copy length differences, font loading without layout shift.
+
+## Result
+
+TODO: copy — what shipped, what landed best with the audience, what would change next iteration.
+
+## Links
+
+- TODO: live URL
+- TODO: walkthrough video

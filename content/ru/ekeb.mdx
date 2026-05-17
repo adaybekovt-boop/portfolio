@@ -1,0 +1,48 @@
+## Задача
+
+TODO: текст — один абзац. Кто такие EKEB, какие аудитории закрывает сайт (абитуриенты, родители, действующие студенты), и что не получалось делать на старом сайте.
+
+## Архитектура
+
+TODO: текст — основные части. App Router, MDX-контент для программ и новостей, R3F-сцена в hero, Lenis, привязанный к GSAP ticker.
+
+```
+Next.js App Router
+   ├── routes (programs, admissions, news, contacts)
+   ├── MDX-контент для статичных страниц
+   ├── Lenis ◄─ GSAP ticker ─► ScrollTrigger
+   └── R3F Canvas (hero) + Motion (раскрытия секций)
+```
+
+## Стек
+
+- **Фреймворк:** Next.js 15 (App Router) + TypeScript
+- **Стили:** Tailwind CSS v4
+- **3D:** Three.js через React Three Fiber + drei (PerformanceMonitor, Float, OrbitControls только в dev)
+- **Motion:** Motion (Framer Motion v12) — раскрытия на уровне компонентов
+- **Скролл:** GSAP + ScrollTrigger, Lenis привязан к GSAP ticker — один источник истины
+- **Контент:** MDX через `@next/mdx`
+- **Деплой:** Vercel
+
+## Решения
+
+TODO: текст. Опорные точки:
+
+1. **Почему R3F, а не предварительно отрендеренное видео.** TODO.
+2. **Почему Lenis на GSAP ticker, а не два независимых цикла.** TODO.
+3. **Почему MDX, а не CMS.** TODO.
+4. **Почему Motion, а не голые CSS-кейфреймы.** TODO.
+5. **Почему один кинематографичный момент в hero, и затем сдержанность.** TODO.
+
+## Сложности
+
+TODO: текст. Опорные точки: FPS-бюджет на слабых устройствах (PerformanceMonitor + тиры), reduced-motion ветка, скролл-хореография, переживающая разницу длин RU↔EN, загрузка шрифтов без layout shift.
+
+## Результат
+
+TODO: текст — что вышло, что лучше всего сработало на аудитории, что бы изменить в следующей итерации.
+
+## Ссылки
+
+- TODO: ссылка на сайт
+- TODO: видео-разбор

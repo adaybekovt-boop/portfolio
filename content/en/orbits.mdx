@@ -1,0 +1,53 @@
+## Problem
+
+TODO: copy — one paragraph stating the user-facing problem Orbits exists to solve. Be concrete about who the user is and what they cannot do today.
+
+## Architecture
+
+TODO: copy — describe the system at a single level of abstraction. Recommended: signaling layer, peer transport, encryption layer, storage layer, platform shells. Include one ASCII diagram if it clarifies.
+
+```
+[ peer A ] ── signaling ──── [ peer B ]
+     │                            │
+     └── WebRTC data channel ─────┘
+                  │
+            E2E encryption
+                  │
+          local-first storage
+```
+
+## Stack
+
+- **Framework:** Flutter (single codebase across iOS, Android, desktop, web)
+- **Language:** Dart
+- **State:** Riverpod
+- **Transport:** flutter_webrtc — WebRTC data channels
+- **Crypto:** libsodium via cryptography_flutter — keypair, ECDH, AEAD
+- **Storage:** Hive / Isar (local-first NoSQL on device)
+- **Build targets:** iOS, Android, macOS, Windows, Linux, Web
+
+## Key decisions
+
+TODO: copy — for each major choice, state the alternative considered and why this one won. Suggested points:
+
+1. **Why Flutter, not native per platform.** TODO.
+2. **Why P2P, not a server.** TODO.
+3. **Why Hive/Isar, not SQLite.** TODO.
+4. **Why libsodium, not platform-default crypto.** TODO.
+5. **Why Riverpod, not BLoC or Provider.** TODO.
+
+## Challenges
+
+TODO: copy — list the hardest problems and how they were resolved. Suggested points: NAT traversal failures, offline message reconciliation, key exchange on first contact, keeping one Flutter codebase clean across six build targets.
+
+## Result
+
+TODO: copy — what works today, what doesn’t, what’s next. Avoid marketing language.
+
+{/* Reserved slot for live demo embed + walkthrough video */}
+
+## Links
+
+- [GitHub repository](https://github.com/adaybekovt-boop/orbits)
+- TODO: demo link
+- TODO: walkthrough video

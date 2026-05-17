@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "siteTitle": "Tamirlan Adaybekov — Software Engineer",
+    "siteDescription": "Full-stack, web, and mobile engineering. Based in Aktobe, Kazakhstan.",
+    "ogAlt": "Tamirlan Adaybekov — Software Engineer"
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "stack": "Stack",
+    "contact": "Contact",
+    "skipToContent": "Skip to content"
+  },
+  "hero": {
+    "available": "Available for full-time and internships",
+    "name": "Tamirlan Adaybekov",
+    "displayName": "Tamer",
+    "role": "Software Engineer",
+    "positioning": "Full-stack, mobile, web. Focus on AI engineering and prompt engineering — combining university with production work.",
+    "ctaWork": "View Orbits",
+    "ctaContact": "Contact",
+    "location": "Aktobe, Kazakhstan"
+  },
+  "work": {
+    "sectionTitle": "Selected Work",
+    "sectionLabel": "Work",
+    "viewCaseStudy": "Read case study",
+    "viewRepo": "Source",
+    "viewLive": "Live"
+  },
+  "about": {
+    "sectionTitle": "About",
+    "sectionLabel": "About",
+    "body": "Full-stack engineer with focus on AI engineering and prompt engineering. Building cross-platform apps, marketing and information sites, AI-driven tooling. Combining university with production work — full pipeline from design to deploy. Open to full-time engineering roles and internships."
+  },
+  "stack": {
+    "sectionTitle": "Stack",
+    "sectionLabel": "Stack",
+    "categories": {
+      "languages": "Languages",
+      "frameworks": "Frameworks",
+      "mobile": "Mobile",
+      "tools": "Tools",
+      "other": "Other"
+    }
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "sectionLabel": "Contact",
+    "intro": "TODO: copy — one sentence. What kinds of conversations you’re open to.",
+    "email": "Email",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built": "Built with Next.js."
+  },
+  "caseStudy": {
+    "backToWork": "Back to work",
+    "role": "Role",
+    "period": "Period",
+    "stack": "Stack",
+    "links": "Links",
+    "demo": "Live demo",
+    "repo": "Repository",
+    "sections": {
+      "problem": "Problem",
+      "architecture": "Architecture",
+      "stack": "Stack",
+      "keyDecisions": "Key decisions",
+      "challenges": "Challenges",
+      "result": "Result",
+      "links": "Links",
+      "context": "Context",
+      "scope": "Scope"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "body": "This page doesn’t exist.",
+    "back": "Back home"
+  },
+  "langSwitcher": {
+    "label": "Language",
+    "en": "EN",
+    "ru": "RU"
+  }
+}
